@@ -24,7 +24,7 @@
     <img alt="Portfolio Preview" 
          width="80%" 
          style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" 
-         src="/bannerPorfolio.webp" 
+         src="/imagen_2026-12-20_214848350.png" 
     />
 </a>
 
