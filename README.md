@@ -24,7 +24,7 @@
     <img alt="Portfolio Preview" 
          width="80%" 
          style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" 
-         src="/imagen_2026-12-20_214848350.png" 
+         src="/imagen_2026-12-20_214848350.webp" 
     />
 </a>
 
@@ -47,7 +47,7 @@
         <h3 align="center" style="color: #44AEFB;">🔥 AnimeLover</h3>
         <div align="center">
           <a href="https://anime-lover-list.vercel.app" target="_blank">
-            <img src="./animeLover.png" width="400" alt="AnimeLover" style="border-radius: 10px;"/>
+            <img src="./animeLover.webp" width="400" alt="AnimeLover" style="border-radius: 10px;"/>
           </a>
           <br><br>
           <p><b>Anime & Manga Tracker</b> - Web application to manage your personal watchlists</p>
@@ -61,7 +61,7 @@
         <h3 align="center" style="color: #44AEFB;">🌐 Browser Extension</h3>
         <div align="center">
           <a href="https://custom-browser-main-page.vercel.app" target="_blank">
-            <img src="./customMainPage.png" width="400" alt="Browser Extension" style="border-radius: 10px;"/>
+            <img src="./customMainPage.webp" width="400" alt="Browser Extension" style="border-radius: 10px;"/>
           </a>
           <br><br>
           <p><b>Browser Extension</b> - Custom start page with useful features</p>
@@ -110,17 +110,17 @@
     </tr>
     <tr>
     <td width="50%">
-        <h3 align="center" style="color: #44AEFB;">💼 Portfolio Laura Castro</h3>
+        <h3 align="center" style="color: #44AEFB;">🎵 Melody</h3>
         <div align="center">
-          <a href="https://lauraacastro.github.io" target="_blank">
-            <img src="https://raw.githubusercontent.com/AgustinBeniteez/AgustinBeniteez/refs/heads/main/laura-profolio-min.png" width="400" alt="Laura Portfolio" style="border-radius: 10px;"/>
+          <a href="https://melody-topaz.vercel.app" target="_blank">
+            <img src="./previewMelody.webp" width="400" alt="Melody" style="border-radius: 10px;"/>
           </a>
           <br><br>
-          <p><b>Professional Portfolio</b> - Clean and elegant design showcase</p>
-          <a href="https://lauraacastro.github.io" target="_blank">
+          <p><b>Music Streaming App</b> - Modern web music player with lyrics and album browsing</p>
+          <a href="https://melody-topaz.vercel.app" target="_blank">
             <img src="https://img.shields.io/badge/Live%20Demo-44AEFB?style=for-the-badge&logo=web&logoColor=white"/>
           </a>
-          <a href="https://github.com/lauraacastro/lauraacastro.github.io" target="_blank">
+          <a href="https://github.com/AgustinBeniteez/melody" target="_blank">
             <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
           </a>
         </div>
@@ -129,7 +129,7 @@
         <h3 align="center" style="color: #44AEFB;"> ARCH: Origins of a King | VideoGame</h3>
         <div align="center">
           <a href="https://agustheking.itch.io/arch" target="_blank">
-            <img src="./portadaArch.png" width="400" alt="ARCH GAME" style="border-radius: 10px;"/>
+            <img src="./portadaArch.webp" width="400" alt="ARCH GAME" style="border-radius: 10px;"/>
           </a>
           <br><br>
           <p><b>Arch Roguelite Survivor</b> - Indie , Java</p>
@@ -156,7 +156,7 @@
         <h3 align="center" style="color: #44AEFB;">⚙️ Indexer Mod</h3>
         <div align="center">
           <a href="https://www.curseforge.com/minecraft/mc-mods/indexer" target="_blank">
-            <img src="https://raw.githubusercontent.com/AgustinBeniteez/AgustinBeniteez/refs/heads/main/indexermod.png" width="600" alt="Indexer Mod" style="border-radius: 10px;"/>
+            <img src="https://raw.githubusercontent.com/AgustinBeniteez/AgustinBeniteez/refs/heads/main/indexermod.webp" width="600" alt="Indexer Mod" style="border-radius: 10px;"/>
           </a>
           <br><br>
           <p><b>Minecraft Storage Automation</b> - Advanced item sorting and organization system for Minecraft 1.20.1</p>
